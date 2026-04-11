@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Email Page | BharatPulse</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .email-container{
+      max-width:1100px;
+      margin:auto;
+      padding:40px 20px;
+    }
+
+    .email-box{
+      background:#ffffff;
+      padding:35px;
+      border-radius:14px;
+      box-shadow:0 15px 35px rgba(0,0,0,0.08);
+      margin-bottom:35px;
+    }
+
+    .email-box h2{
+      color:#7b1e1e;
+      margin-bottom:15px;
+      border-bottom:2px solid #eee;
+      padding-bottom:8px;
+    }
+
+    .email-box p{
+      color:#555;
+      font-size:15px;
+      line-height:1.7;
+    }
+
+    .email-box button{
+      margin-top:15px;
+      padding:10px 25px;
+      background:#7b1e1e;
+      border:none;
+      color:#fff;
+      border-radius:20px;
+      cursor:pointer;
+      font-size:14px;
+    }
+
+    .email-box button:hover{
+      background:#9c2626;
+    }
+  </style>
+</head>
+
+<body>
+    <script>
+        let slides = document.querySelectorAll(".slide");
+        let index = 0;
+        
+        setInterval(() => {
+          slides[index].classList.remove("active");
+          index = (index + 1) % slides.length;
+          slides[index].classList.add("active");
+        }, 3000);
+        </script>
+        
+    <div class="news-ticker">
+        <div class="ticker-label">BREAKING</div>
+        <div class="ticker-wrap">
+          <div class="ticker-move">
+            <span>
+              Government announces new digital reforms • Stock market opens strong • 
+              Weather department issues rainfall alert • Election preparations intensify •
+            </span>
+          </div>
+        </div>
+      </div>
+      
+
+<header>
+  <div class="container">
+    <h1>BharatPulse</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="shows.html">Shows</a>
+      <a href="live.html">Live</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="email.html" class="active">Email</a>
+      <a href="m_mark.html" class="active">Mobile Marketing</a>
+      <a href="videos.html">Videos</a>
+
+
+    </nav>
+  </div>
+</header>
+
+<div class="page-title">
+  <h1>Email Center</h1>
+  <p>Promotions • Latest News • Blogs delivered in your inbox</p>
+</div>
+
+<main class="email-container">
+
+    <section class="email-box">
+        <h2>📢 Promotion & Latest News</h2>
+      
+        <div class="slider">
+          <img src="images/parliament.jpg" alt="Indian Parliament" class="slide active">
+          <img src="images/economy.jpg" alt="Indian Economy" class="slide">
+          <img src="images/election.jpg" alt="Indian Elections" class="slide">
+          
+          <!--    <img src="election.jpg" class="slide active">
+                  <img src="news2.jpg" class="slide"> 
+                  <img src="news3.jpg" class="slide">              -->
+
+        </div>
+      
+        <p> 
+          Subscribe now and get breaking news alerts, top stories,
+          and exclusive blog updates directly in your inbox.
+        </p>
+      
+        <button>Subscribe Now</button>
+      </section>
+      
+
+  <!-- NEWS BLOCK -->
+  <section class="email-box">
+    <h2>📰 Latest News</h2>
+    <p>
+      Stay updated with real-time national and international news,
+      government announcements, election updates, business headlines,
+      and sports highlights — all delivered via email.
+    </p>
+    <button>Read News</button>
+  </section>
+
+  <!-- BLOG BLOCK -->
+  <section class="email-box">
+    <h2>📩 Subscribe to Newsletter</h2>
+  
+    <form action="subscribe.php" method="post">
+      <input type="text" name="name" placeholder="Your Name" required
+       style="width:100%;padding:12px;margin-bottom:12px">
+  
+      <input type="email" name="email" placeholder="Your Email" required
+       style="width:100%;padding:12px;margin-bottom:12px">
+  
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+  
+  <section class="email-box">
+    <h2>✍ Blog Updates</h2>
+    <p>
+      Read in-depth articles, explainers, expert opinions, and analysis
+      on politics, economy, technology, and social issues curated by
+      BharatPulse editorial team.
+    </p>
+    <button>Read Blog</button>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 <strong>BharatPulse</strong> – Trusted Indian Digital News Platform</p>
+</footer>
+
+</body>
+</html>
